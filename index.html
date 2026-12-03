@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simple — Головна</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#home">simple<span>.</span></a>
+      <nav class="nav" aria-label="Головна навігація">
+        <a class="nav__link nav__link--active" href="#home">Головна</a>
+        <a class="nav__link" href="#about">Про нас</a>
+        <a class="nav__link" href="#services">Послуги</a>
+        <a class="nav__link" href="#contact">Контакти</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero__content">
+        <p class="eyebrow">ЛАСКАВО ПРОСИМО НА SIMPLE</p>
+        <h1 class="hero__title">Простір для твоїх ідей</h1>
+        <p class="hero__text">Ми створюємо прості та зрозумілі рішення, які допомагають зосередитися на головному.</p>
+        <a class="button" href="#about">Дізнатися більше</a>
+      </div>
+      <div class="hero__visual" aria-hidden="true">
+        <div class="hero__visual-card">
+          <span class="hero__visual-icon">✦</span>
+          <span class="hero__visual-caption">KEEP IT SIMPLE</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container about__inner">
+        <div>
+          <p class="eyebrow">ПРО НАС</p>
+          <h2 class="section-title">Менше зайвого — більше важливого</h2>
+        </div>
+        <p class="about__text">Simple — це концепція простоти, зручності та зрозумілого дизайну. Ми прагнемо зробити кожну взаємодію легкою та приємною.</p>
+      </div>
+    </section>
+
+    <section class="services container" id="services">
+      <p class="eyebrow">НАШІ ПЕРЕВАГИ</p>
+      <h2 class="section-title">Що для нас важливо</h2>
+      <div class="services__grid">
+        <article class="card">
+          <span class="card__number">01</span>
+          <h3 class="card__title">Простота</h3>
+          <p class="card__text">Зрозумілий вигляд і нічого зайвого в інтерфейсі.</p>
+        </article>
+        <article class="card">
+          <span class="card__number">02</span>
+          <h3 class="card__title">Зручність</h3>
+          <p class="card__text">Логічна структура, якою легко користуватися.</p>
+        </article>
+        <article class="card">
+          <span class="card__number">03</span>
+          <h3 class="card__title">Якість</h3>
+          <p class="card__text">Увага до деталей та охайне виконання.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact__inner">
+        <div>
+          <p class="eyebrow eyebrow--light">ЗВ'ЯЖІТЬСЯ З НАМИ</p>
+          <h2 class="contact__title">Є запитання?</h2>
+          <p class="contact__text">Будемо раді почути від вас.</p>
+        </div>
+        <a class="button button--light" href="mailto:hello@example.com">Написати нам</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a class="logo logo--footer" href="#home">simple<span>.</span></a>
+      <p class="footer__copy">© 2026 Simple. Усі права захищені.</p>
+    </div>
+  </footer>
+</body>
+</html>
